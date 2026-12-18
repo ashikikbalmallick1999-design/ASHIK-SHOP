@@ -3,99 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ashik Cyber Cafe - Rajarampur</title>
+<title>Ashik Cyber Cafe - Achipur</title>
 <style>
-body{font-family:Arial;background:#f0f2f5;margin:0;padding:0}
-.header{background:#0b5ed7;color:white;padding:20px;text-align:center}
-.header h1{margin:0}
+body{font-family:Arial;background:#f0f2f5;margin:0}
+.header{background:#0b5ed7;color:white;padding:25px 15px;text-align:center}
+.header h1{margin:0;font-size:28px}
 .header p{margin:5px}
-.box{background:white;margin:15px;padding:15px;border-radius:10px;box-shadow:0 0 5px #ccc}
-input{width:95%;padding:10px;margin:5px 0;border:1px solid #ccc;border-radius:5px}
-button{background:#0b5ed7;color:white;padding:10px 15px;border:none;border-radius:5px;width:100%;font-size:16px}
-table{width:100%;border-collapse:collapse}
-td{padding:8px;border-bottom:1px solid #eee}
-.price{color:green;font-weight:bold;text-align:right}
-.hidden{display:none}
+.box{background:white;margin:12px;padding:15px;border-radius:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#f8f9ff;border:1px solid #ddd;border-radius:10px;padding:12px;text-align:center}
+.card .logo{font-size:35px}
+.card b{display:block;margin:5px 0;font-size:14px}
+.price{color:green;font-weight:bold}
+.wa{position:fixed;bottom:15px;right:15px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
+.call{background:green;color:white;padding:12px;display:block;text-align:center;border-radius:8px;text-decoration:none;font-size:18px;margin-top:10px}
 </style>
 </head>
 <body>
-
 <div class="header">
-<h1>ASHIK CYBER CAFE</h1>
-<p>Rajarampur, Swarupnagar, West Bengal</p>
-<p>Call / WhatsApp: 6289361870</p>
+<h1>🖥️ ASHIK CYBER CAFE</h1>
+<p>📍 Achipur, Borobottola, Pin - 700138</p>
+<p>📞 6289361870</p>
+<p>⏰ Sokale 10ta off time 2 to 5- Raat 10ta</p>
 </div>
-
-<!-- LOGIN BOX -->
-<div class="box" id="loginBox">
-<h2>Login</h2>
-<p>Login ID: Tomar Mobile Number</p>
-<input id="loginId" placeholder="Login ID / Mobile Number">
-<input id="loginPass" type="password" placeholder="Password">
-<button onclick="login()">Login</button>
-<p style="font-size:13px;color:red">Demo Password: 1234 <br> Pore tumi nijer password bosabe</p>
-<hr>
-<h3>New User Add</h3>
-<input id="newId" placeholder="Notun User ID / Number">
-<input id="newPass" type="password" placeholder="Notun Password">
-<button onclick="addUser()" style="background:green">New User Add Koro</button>
-<p id="msg"></p>
-</div>
-
-<!-- MAIN WEBSITE -->
-<div id="mainBox" class="hidden">
 <div class="box">
-<h2>Amader Services & Price List</h2>
-<table>
-<tr><td>Voter Mobile Link Instant</td><td class="price">Rs 100</td></tr>
-<tr><td>Voter Photo + Download</td><td class="price">Rs 70</td></tr>
-<tr><td>RC Number 70 / RC Download</td><td class="price">Rs 100</td></tr>
-<tr><td>1. Aadhar Print</td><td class="price">Rs 70</td></tr>
-<tr><td>2. Voter Correction / New</td><td class="price">Rs 150 / 199</td></tr>
-<tr><td>3. Ration Card New / Correction</td><td class="price">Rs 199 / 150</td></tr>
-<tr><td>4. PAN New / Correction</td><td class="price">Rs 200 / 300</td></tr>
-<tr><td>5. Birth Certificate Download</td><td class="price">Rs 250</td></tr>
-<tr><td>6. Life Certificate</td><td class="price">Rs 50</td></tr>
-<tr><td>7. Udyam Aadhar</td><td class="price">Rs 300</td></tr>
-<tr><td>8. Trade Licence</td><td class="price">Price Call Korun</td></tr>
-<tr><td>9. Food Licence</td><td class="price">Price Call Korun</td></tr>
-<tr><td>10. Mobile Recharge & Bill Payment</td><td class="price">Available</td></tr>
-<tr><td>11. Print & Xerox</td><td class="price">Available</td></tr>
-<tr><td>12. Online Form Fillup</td><td class="price">Available</td></tr>
-<tr><td>13. Online Ticket Booking</td><td class="price">Available</td></tr>
-<tr><td>14. Passport Size Photo 5 pcs</td><td class="price">Rs 50</td></tr>
-<tr><td>15. New Passport Application</td><td class="price">Available</td></tr>
-<tr><td>16. Property Tax</td><td class="price">Available</td></tr>
-<tr><td>17. Car Insurance</td><td class="price">Available</td></tr>
-<tr><td>18. Car Tax</td><td class="price">Available</td></tr>
-<tr><td>19. Driving Licence</td><td class="price">Available</td></tr>
-</table>
-<br>
-<a href="https://wa.me/916289361870"><button style="background:green">WhatsApp e Order Koro</button></a>
-<br><br>
-<button onclick="logout()" style="background:red">Logout</button>
+<h2>🛎️ Amader Services</h2>
+<div class="grid">
+<div class="card"><div class="logo">📱</div><b>Voter Mobile Link Instant</b><span class="price">Rs 100</span></div>
+<div class="card"><div class="logo">🗳️</div><b>Voter Photo + Download</b><span class="price">Rs 70</span></div>
+<div class="card"><div class="logo">🔢</div><b>RC Number</b><span class="price">Rs 70</span></div>
+<div class="card"><div class="logo">🚗</div><b>RC Download</b><span class="price">Rs 100</span></div>
+<div class="card"><div class="logo">🧾</div><b>1. Aadhar Print</b><span class="price">Rs 70</span></div>
+<div class="card"><div class="logo">✏️</div><b>2. Voter Correction / New</b><span class="price">Rs 150 / 199</span></div>
+<div class="card"><div class="logo">🍚</div><b>3. Ration Card New / Correction</b><span class="price">Rs 199 / 150</span></div>
+<div class="card"><div class="logo">💳</div><b>4. PAN New / Correction</b><span class="price">Rs 200 / 300</span></div>
+<div class="card"><div class="logo">👶</div><b>5. Birth Certificate Download</b><span class="price">Rs 250</span></div>
+<div class="card"><div class="logo">👴</div><b>6. Life Certificate</b><span class="price">Rs 50</span></div>
+<div class="card"><div class="logo">🏭</div><b>7. Udyam Aadhar</b><span class="price">Rs 300</span></div>
+<div class="card"><div class="logo">🏪</div><b>8. Trade Licence</b><span class="price">Call Korun</span></div>
+<div class="card"><div class="logo">🍔</div><b>9. Food Licence</b><span class="price">Call Korun</span></div>
+<div class="card"><div class="logo">📱</div><b>10. Recharge & Bill Payment</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">🖨️</div><b>11. Print & Xerox</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">📝</div><b>12. Online Form Fillup</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">🎟️</div><b>13. Ticket Booking</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">📸</div><b>14. Passport Photo 5 pcs</b><span class="price">Rs 50</span></div>
+<div class="card"><div class="logo">✈️</div><b>15. New Passport Apply</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">🏠</div><b>16. Property Tax</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">🚘</div><b>17. Car Insurance</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">🧾</div><b>18. Car Tax</b><span class="price">Available</span></div>
+<div class="card"><div class="logo">🪪</div><b>19. Driving Licence</b><span class="price">Available</span></div>
 </div>
+<a class="call" href="tel:6289361870">📞 Ekhon Call Koro</a>
 </div>
-
-<script>
-let users = JSON.parse(localStorage.getItem("users")) || {"6289361870":"Ashik@1999"};
-function login(){
-  let id = document.getElementById("loginId").value;
-  let pass = document.getElementById("loginPass").value;
-  if(users[id] && users[id]==pass){
-    document.getElementById("loginBox").classList.add("hidden");
-    document.getElementById("mainBox").classList.remove("hidden");
-  } else { alert("ID / Password Vul Ache!"); }
-}
-function addUser(){
-  let id = document.getElementById("newId").value;
-  let pass = document.getElementById("newPass").value;
-  if(id==""||pass==""){alert("ID ar Password dao");return;}
-  users[id]=pass;
-  localStorage.setItem("users", JSON.stringify(users));
-  document.getElementById("msg").innerText = "Notun User Add Hoye Geche! Ebar Login Koro - ID: "+id;
-}
-function logout(){ location.reload(); }
-</script>
+<a class="wa" href="https://wa.me/916289361870?text=Hello%20Ashik%20Cyber%20Cafe%2C%20amar%20ekta%20kaj%20ache">💬 WhatsApp</a>
 </body>
 </html>
+
+
+
+
+
+ 
